@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgendaTurnos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f3f6fa;
+            color: #263445;
+        }
+
+        header {
+            background: #176b87;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #176b87;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        input, select, button {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #176b87;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #e1e8ef;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AgendaTurnos</h1>
+        <p>Portal de información y solicitud de horas médicas</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Especialidades médicas</h2>
+            <ul>
+                <li>Medicina general</li>
+                <li>Pediatría</li>
+                <li>Cardiología</li>
+                <li>Dermatología</li>
+                <li>Oftalmología</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Horarios disponibles</h2>
+            <ul>
+                <li>Medicina general: lunes, 09:00 - 12:00</li>
+                <li>Pediatría: martes, 10:00 - 13:00</li>
+                <li>Cardiología: miércoles, 14:00 - 17:00</li>
+                <li>Dermatología: jueves, 09:00 - 11:00</li>
+                <li>Oftalmología: viernes, 11:00 - 13:00</li>
+            </ul>
+            <p>Los horarios presentados son simulados y tienen fines demostrativos.</p>
+        </section>
+
+        <section>
+            <h2>Solicitud de hora médica</h2>
+            <form>
+                <input type="text" placeholder="Nombre del paciente">
+                <input type="email" placeholder="Correo electrónico">
+
+                <select>
+                    <option value="">Seleccionar especialidad</option>
+                    <option>Medicina general</option>
+                    <option>Pediatría</option>
+                    <option>Cardiología</option>
+                    <option>Dermatología</option>
+                    <option>Oftalmología</option>
+                </select>
+
+                <input type="date">
+                <button type="button">Solicitar hora</button>
+            </form>
+            <p>Formulario demostrativo. No se procesan solicitudes reales.</p>
+        </section>
+
+        <section>
+            <h2>Estado del servicio</h2>
+            <p>El portal AgendaTurnos se encuentra disponible.</p>
+            <p>Para comprobar el servicio, acceder a <a href="verificacion.html">Verificación del servicio</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>AgendaTurnos - Servicio de demostración</p>
+    </footer>
+
+</body>
+</html>
