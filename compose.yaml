@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: agendaturnos:local
+    image: agendaturnos:${IMAGE_TAG:-local}
     container_name: agendaturnos
     ports:
       - "8080:80"
